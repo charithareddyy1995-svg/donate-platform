@@ -1,0 +1,321 @@
+:root {
+  --bg: #f7faf8;
+  --surface: #ffffff;
+  --sage-wash: #eaf4ee;
+  --sage-btn: #d8eae0;
+  --border: #d5e3db;
+  --text: #1b2621;
+  --muted: #56665e;
+  --primary: #2e6f56;
+  --primary-dark: #1e4d3b;
+  --footer-bg: #162620;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+/* Minimal Top Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(247, 250, 248, 0.95);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+}
+
+.topbar-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand {
+  border: 0;
+  background: none;
+  font-weight: 800;
+  font-size: 18px;
+  color: var(--primary-dark);
+  cursor: pointer;
+  margin-right: auto;
+}
+
+.city-chip {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.btn {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--primary-dark);
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-sage {
+  background: var(--sage-btn);
+  border-color: #bfd8ca;
+  color: var(--primary-dark);
+}
+
+.btn-block {
+  width: 100%;
+  padding: 13px 16px;
+  font-size: 15px;
+}
+
+/* Shell */
+.shell {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 18px 16px 32px;
+}
+
+/* 1. Soft Pastel Sage Mission Card */
+.mission-card {
+  background: var(--sage-wash);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  padding: 26px 20px;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.motto-pill {
+  display: inline-block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--primary-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-bottom: 12px;
+}
+
+.mission-card h1 {
+  margin: 0 0 12px;
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 5vw, 32px);
+  color: var(--primary-dark);
+  line-height: 1.25;
+}
+
+.mission-story {
+  margin: 0;
+  color: #2c3b34;
+  font-size: 15px;
+}
+
+/* 2. Stacked Vertical How It Works Cards */
+.section-heading {
+  text-align: center;
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: var(--primary-dark);
+}
+
+.how-stack {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.how-row {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 14px 16px;
+}
+
+.how-row h3 {
+  margin: 0 0 4px;
+  font-size: 15px;
+  color: var(--primary-dark);
+}
+
+.how-row p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* 3. Bottom Action Panel (Donate / Request / My Lists) */
+.action-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  display: grid;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.sub-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  padding-top: 4px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* Feed View */
+.card-list {
+  display: grid;
+  gap: 10px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 11px;
+  background: var(--sage-wash);
+  color: var(--primary-dark);
+}
+
+.card-title {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  background: var(--sage-wash);
+  color: var(--primary-dark);
+}
+
+.meta {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Floating Language Switcher (Bottom Right) */
+.lang-fab {
+  position: fixed;
+  right: 16px;
+  bottom: 20px;
+  z-index: 40;
+  display: flex;
+  gap: 4px;
+  padding: 5px;
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 6px 20px rgba(22, 38, 32, 0.16);
+}
+
+.lang-pill {
+  border: none;
+  background: transparent;
+  color: var(--primary-dark);
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lang-pill.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+/* Dark Trust Footer */
+.site-footer {
+  background: var(--footer-bg);
+  color: #e5e7eb;
+  padding: 28px 16px 76px;
+  text-align: center;
+}
+
+.footer-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  display: grid;
+  gap: 10px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.footer-links button {
+  background: none;
+  border: none;
+  color: #a7f3d0;
+  font-size: 12px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.footer-copy {
+  font-size: 11px;
+  color: #9ca3af;
+}
