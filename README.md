@@ -3,6 +3,10 @@
 
 A full-stack, mobile-responsive hyperlocal community giving platform that bridges the gap between people with extra usable essentials (books, clothes, packed food, daily goods) and individuals or neighbors in need.
 
+- **Live Web App:** https://donate-platform-xi.vercel.app/
+- **API & Swagger Docs:** https://onrender.com
+
+
 ---
 
 ## 🎯 Problem & Core Workflows
