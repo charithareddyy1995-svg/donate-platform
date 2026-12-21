@@ -1,4 +1,4 @@
-# DONATE — From Your Heart to Their Hands ❤️
+# DONATE — From Your Heart to Their Hands 
 > *"Take lifetime happiness from kindness."*
 
 A full-stack, mobile-responsive hyperlocal community giving platform that bridges the gap between people with extra usable essentials (books, clothes, packed food, daily goods) and individuals or neighbors in need.
